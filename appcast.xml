@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>TubeDrop Updates</title>
+        <link>https://raw.githubusercontent.com/jomaugo/tubedrop-appcast/main/appcast.xml</link>
+        <description>Most recent updates to TubeDrop.</description>
+        <language>en</language>
+        <item>
+            <title>Version 1.0</title>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <pubDate>Tue, 01 Apr 2026 00:00:00 +0000</pubDate>
+            <description><![CDATA[
+                <h2>TubeDrop 1.0</h2>
+                <p>Initial release.</p>
+            ]]></description>
+            <enclosure url="https://github.com/jomaugo/tubedrop-appcast/releases/download/v1.0/TubeDrop.dmg"
+                       sparkle:version="1"
+                       sparkle:shortVersionString="1.0"
+                       length="0"
+                       type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
